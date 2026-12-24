@@ -1,0 +1,24 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+out/
+.remotion/
+
+# Local media assets (keep directory structure with .gitkeep)
+public/audio/*
+!public/audio/.gitkeep
+public/uploads/*
+!public/uploads/.gitkeep
+*.mp4
+*.mov
+*.mp3
+*.mpeg
+*.wav
+*.m4a
+
+# OS & logs
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*

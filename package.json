@@ -1,0 +1,47 @@
+{
+  "name": "neon-lyric-1",
+  "version": "1.0.0",
+  "description": "3D Neon Code Lyric Video Generator & Remotion Studio",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.547",
+    "@remotion/cli": "4.0.547",
+    "@remotion/player": "4.0.547",
+    "@remotion/renderer": "4.0.547",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "lucide-react": "^0.511.0",
+    "multer": "^2.0.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.547"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@types/web": "0.0.166",
+    "@vitejs/plugin-react": "^4.5.2",
+    "concurrently": "^9.1.2",
+    "typescript": "5.9.3",
+    "vite": "^6.3.5"
+  },
+  "scripts": {
+    "dev": "concurrently \"npm:dev:server\" \"npm:dev:web\"",
+    "dev:web": "vite --port 5173",
+    "dev:server": "node server/index.mjs",
+    "remotion": "remotion studio src/remotion/index.ts",
+    "render:you-lany": "remotion render src/remotion/index.ts YouLany out/you-lany-120fps.mp4 --codec=h264 --pixel-format=yuv420p --jpeg-quality=90",
+    "render:hurricane": "remotion render src/remotion/index.ts FlowerInAHurricane out/flower-in-a-hurricane-120fps.mp4 --codec=h264 --pixel-format=yuv420p --jpeg-quality=90",
+    "render:ill-like-you": "remotion render src/remotion/index.ts IllLikeYou out/ill-like-you-120fps.mp4 --codec=h264 --pixel-format=yuv420p --jpeg-quality=90",
+    "render:arrest": "remotion render src/remotion/index.ts UnderArrest out/under-arrest-120fps.mp4 --codec=h264 --pixel-format=yuv420p",
+    "render:confident": "remotion render src/remotion/index.ts Confident out/confident-120fps.mp4 --codec=h264 --pixel-format=yuv420p",
+    "render:kiss": "remotion render src/remotion/index.ts KissAndTell out/kiss-and-tell-120fps.mp4 --codec=h264 --pixel-format=yuv420p",
+    "render:christmas": "remotion render src/remotion/index.ts MerryChristmas out/merry-christmas-120fps.mp4 --codec=h264 --pixel-format=yuv420p",
+    "render:december": "remotion render src/remotion/index.ts December out/december-120fps.mp4 --codec=h264 --pixel-format=yuv420p",
+    "typecheck": "tsc --noEmit"
+  }
+}
